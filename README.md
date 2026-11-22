@@ -4,7 +4,7 @@
 
 Computer Science undergraduate at **Hebei University of Technology**.
 
-My work focuses on **vision-language-action (VLA) model evaluation** and the **robustness of embodied AI systems**. I build evaluation workflows, analyze rollout failures, and develop research tools that make experiments reproducible and results easy to inspect.
+My work focuses on **vision-language-action (VLA) model and world-action-model (WAM)  evaluation** and the **robustness of embodied AI systems**. I build evaluation workflows, analyze rollout failures, and develop research tools that make experiments reproducible and results easy to inspect.
 
 ## Research & Engineering
 
